@@ -1,0 +1,7 @@
+name: l-teleportbow
+version: '1.0-BETA'
+main: it.onlynelchilling.teleportbow.TeleportBow
+api-version: '1.21'
+authors:
+  - onlynelchilling
+

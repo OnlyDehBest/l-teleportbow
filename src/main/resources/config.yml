@@ -1,0 +1,37 @@
+#Teleport Bow plugin configuration file
+
+bow:
+  name: "<red><bold>ᴛᴇʟᴇᴘᴏʀᴛ ʙᴏᴡ <reset><gray>(Right-click)"
+  lore:
+    - "<gray>Right-click to shoot!"
+  unbreakable: true
+  enchantments:
+    infinity: 1
+  item-slot: 0
+
+arrow:
+  item-slot: 1
+  amount: 1
+  trail-particle: HEART
+  trail-particle-count: 3
+
+teleport:
+  cooldown-seconds: 3
+  particle: PORTAL
+  particle-count: 50
+  sound: ENTITY_ENDERMAN_TELEPORT
+  sound-volume: 1.0
+  sound-pitch: 1.0
+
+permissions:
+  require-use: true
+  use: "teleportbow.use"
+  reload: "teleportbow.reload"
+  cooldown-bypass: "teleportbow.bypass"
+
+messages:
+  prefix: "<red><bold>ᴛᴇʟᴇᴘᴏʀᴛ ʙᴏᴡ <reset><gray>| "
+  reload: "<green>Configuration reloaded successfully!"
+  cooldown: "<red>You must wait <yellow><remaining><red> seconds before using the bow again."
+  no-permission: "<red>You don't have permission to use this."
+
